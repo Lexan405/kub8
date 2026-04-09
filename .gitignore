@@ -1,0 +1,31 @@
+# Terraform: состояние и секреты (автогенерируемые / чувствительные)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+key.json
+
+# SSH-ключи (приватные)
+id_rsa
+id_ed25519
+id_ecdsa
+*.pem
+*.key
+
+# Файлы проекта, которые не должны попадать в репо
+Адреса нод.txt
+
+# Kubernetes: локальный конфиг с токенами
+.kube/config
+
+# Временные и лог-файлы (от отладки)
+*.log
+tmp/
+temp/
+*.tmp
+
+# Редакторы (nano, VS Code)
+*.swp
+*.swo
+*~
+.vscode/
